@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# 构建产物
+SwiftDBF.app/
+*.dSYM
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# IDE
+.idea/
