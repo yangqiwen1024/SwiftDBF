@@ -14,6 +14,7 @@ rm -rf "${APP_DIR}"
 mkdir -p "${APP_DIR}/Contents/MacOS" "${APP_DIR}/Contents/Resources"
 cp "${BIN}" "${APP_DIR}/Contents/MacOS/${APP_NAME}"
 cp "Info.plist" "${APP_DIR}/Contents/Info.plist"
+cp "AppIcon.icns" "${APP_DIR}/Contents/Resources/AppIcon.icns"
 
 echo "==> ad-hoc 签名"
 codesign --force --deep --sign - "${APP_DIR}"
